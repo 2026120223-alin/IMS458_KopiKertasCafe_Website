@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Kopi & Kertas Café for enquiries and table reservations.">
+    <title>Kopi &amp; Kertas | Contact Us</title>
+    <link rel="stylesheet" href="asset/css/style.css">
+</head>
+
+<body>
+<header class="site-header">
+    <div class="container nav-wrapper">
+        <a href="index.html" class="logo">Kopi &amp; Kertas</a>
+
+        <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="study-space.html">Study &amp; Perks</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="beans.html">Coffee Guide</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="events.html">Events &amp; FAQ</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main-content" class="container section-padding">
+
+    <section>
+        <h1>Contact Us</h1>
+        <p>Have a question or planning a study session with friends? Get in touch with us. We would love to hear from you!</p>
+    </section>
+
+    <section class="section-padding">
+        <h2>Get in Touch</h2>
+
+        <div class="card-grid">
+
+            <article class="card">
+                <h3>Our Location</h3>
+                <p>Kopi &amp; Kertas Café,</p>
+                <p>Jalan Bukit Cheylon, 50200,</p>                
+                <p>Kuala Lumpur, Malaysia</p>
+            </article>
+
+            <article class="card">
+                <h3>Opening Hours</h3>
+                <p>Monday – Friday: 8:00 AM – 10:00 PM</p>
+                <p>Saturday – Sunday: 9:00 AM – 11:00 PM</p>
+            </article>
+
+            <article class="card">
+                <h3>Contact Information</h3>
+                <p>Email: kopikertas@gmail.com</p>
+                <p>Phone: +60 12-345 6789</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <h2>Send Us a Message</h2>
+        <p>Fill in the form below for enquiries or table reservations.</p>
+
+        <form id="contactForm">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Enquiry Type</label>
+                <select id="subject" name="subject" required>
+                    <option value="">Select an enquiry type</option>
+                    <option value="General Enquiry">General Enquiry</option>
+                    <option value="Table Reservation">Table Reservation</option>
+                    <option value="Study Space">Study Space</option>
+                    <option value="Event Booking">Event Booking</option>
+                    <option value="Catering Booking">Catering Booking</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="catering-package">Catering Package (Optional)</label>
+                <select id="catering-package" name="catering-package">
+                    <option value="">Select a catering package</option>
+                    <option value="Classic Coffee">Classic Coffee</option>
+                    <option value="Coffee & Bites">Coffee & Bites</option>
+                    <option value="Complete Gathering">Complete Gathering</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Reservation Date</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Write your message here..."
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Submit Message</button>
+
+            <p id="form-status" role="status" aria-live="polite"></p>
+
+        </form>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- COMPANY INFO -->
+        <div class="footer-column">
+            <h3>COMPANY INFO</h3>
+
+            <p><strong>Kopi &amp; Kertas Café</strong></p>
+
+            <p>
+                Welcome to Kopi &amp; Kertas Café, a cozy
+                destination for quality coffee, delicious
+                pastries and a comfortable space for studying,
+                relaxing and connecting.
+            </p>
+
+            <p class="ssm-info">
+                SSM Registration No.: FICT-IMS458-2026
+            </p>
+        </div>
+
+        <!-- LEGALS -->
+        <div class="footer-column">
+            <h3>LEGALS</h3>
+
+            <ul>
+                <li><a href="legal.html#terms">Terms &amp; Conditions</a></li>
+                <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                <li><a href="legal.html#shipping">Shipping &amp; Return Policy</a></li>
+                <li><a href="legal.html#disclaimer">Disclaimer</a></li>
+            </ul>
+        </div>
+
+        <!-- RESOURCES -->
+        <div class="footer-column">
+            <h3>RESOURCES</h3>
+
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="catering.html">Services</a></li>
+                <li><a href="menu.html">Products</a></li>
+                <li><a href="contact.html">Bookings</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT US -->
+        <div class="footer-column">
+            <h3>CONTACT US</h3>
+
+            <ul>
+                <li>Email: kopikertas@gmail.com</li>
+                <li>Phone: +60 12-3456789</li>
+                <li>Address: Kopi & Kertas Café, Jalan Bukit Cheylon, 50200, Kuala Lumpur, Malaysia</li>
+                <li>Website: https://www.kopikertas.com</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 Kopi &amp; Kertas Café. All rights reserved.</p>
+        <p>IMS458 Group Assignment.</p>
+    </div>
+</footer>
+
+<script src="js/form.js"></script>
+
+</body>
+</html>

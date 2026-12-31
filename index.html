@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" >
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="Kopi & Kertas — A neighborhood specialty coffee and study café.">
+  <title>Kopi &amp; Kertas | Home</title>
+  <link rel="stylesheet" href="asset/css/style.css">
+</head>
+
+<body class="home-page">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">Kopi &amp; Kertas</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="study-space.html">Study &amp; Perks</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="beans.html">Coffee Guide</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events &amp; FAQ</a></li>
+          <li><a href="catering.html">Catering</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h1>Brewed for Focus, Baked for Comfort</h1>
+        <p>Your neighborhood specialty café with fast Wi-Fi, quiet study corners, and freshly roasted local coffee.</p>
+        <a href="menu.html" class="btn">Explore Our Menu</a>
+        <a href="contact.html" class="btn btn-secondary">Reserve a Table</a>
+      </div>
+    </section>
+
+    <!-- Storefront Photo (Above Café Highlights) -->
+    <section class="container section-padding" aria-label="Kopi & Kertas Storefront">
+      <figure class="storefront-banner">
+        <img src="asset/images/store-front.png" alt="Front exterior of Kopi & Kertas Café with warm wooden signage and glass windows" class="content-image">
+      </figure>
+    </section>
+
+    <!-- JS Feature 1: Accessible Study Space & Events Tabs -->
+    <section class="container section-padding" aria-labelledby="highlights-heading">
+      <h2 id="highlights-heading">Café Highlights</h2>
+      <div class="tabs-container">
+        <div role="tablist" aria-label="Café Highlights" class="tab-buttons">
+          <button role="tab" aria-selected="true" aria-controls="panel-study" id="tab-study" class="tab-btn active">
+            Study Space
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="panel-events" id="tab-events" class="tab-btn" tabindex="-1">
+            Weekly Events
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="panel-hours" id="tab-hours" class="tab-btn" tabindex="-1">
+            Opening Hours
+          </button>
+        </div>
+
+        <div role="tabpanel" id="panel-study" aria-labelledby="tab-study" class="tab-panel">
+          <h3>Study-Friendly Amenities</h3>
+          <ul>
+            <li>High-speed fiber Wi-Fi for students and remote workers.</li>
+            <li>Power outlets available at every wall and communal table.</li>
+            <li>Designated Quiet Zone from 9:00 AM to 5:00 PM daily.</li>
+          </ul>
+          <p><a href="study-space.html" class="btn btn-secondary">View Zones &amp; Student Perks</a></p>
+        </div>
+
+        <div role="tabpanel" id="panel-events" aria-labelledby="tab-events" class="tab-panel" hidden>
+          <h3>Community Gatherings</h3>
+          <ul>
+            <li><strong>Thursday Open Mic:</strong> Acoustic sets from 7:30 PM – 9:30 PM.</li>
+            <li><strong>Saturday Latte Art Demo:</strong> Free beginner tips at 3:00 PM.</li>
+          </ul>
+        </div>
+
+        <div role="tabpanel" id="panel-hours" aria-labelledby="tab-hours" class="tab-panel" hidden>
+          <h3>Visit Us</h3>
+          <p><strong>Monday – Friday:</strong> 8:00 AM – 10:00 PM</p>
+          <p><strong>Saturday – Sunday:</strong> 9:00 AM – 11:00 PM</p>
+        </div>
+      </div>
+    </section>
+
+<!-- Featured Preview -->
+    <section class="container section-padding">
+      <h2>Signature Picks</h2>
+      <div class="card-grid team-grid">
+        <article class="card">
+          <img src="asset/images/gula-melaka2.png" alt="Iced Gula Melaka Latte in a clear glass">
+          <h3>Gula Melaka Latte</h3>
+          <p>Double espresso with caramelized palm sugar and steamed oat or dairy milk.</p>
+        </article>
+        <article class="card">
+          <img src="asset/images/Danish.png" alt="Flaky butter danish dusted with matcha">
+          <h3>Matcha Almond Danish</h3>
+          <p>Baked fresh every morning with ceremonial-grade matcha cream.</p>
+        </article>
+        <article class="card">
+          <img src="asset/images/pour.png" alt="Hand-brewed single-origin pour-over coffee in a glass server">
+          <h3>Single-Origin Pour-Over</h3>
+          <p>Clean, aromatic filter brew featuring rotating Malaysian and regional beans.</p>
+        </article>
+        <article class="card">
+          <img src="asset/images/walnut-loaf.png" alt="Warm slice of toasted vegan banana bread with walnuts">
+          <h3>Vegan Banana Walnut Loaf</h3>
+          <p>Small-batch loaf lightly spiced with cinnamon and toasted walnuts—ideal for study breaks.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- COMPANY INFO -->
+        <div class="footer-column">
+            <h3>COMPANY INFO</h3>
+
+            <p><strong>Kopi &amp; Kertas Café</strong></p>
+
+            <p>
+                Welcome to Kopi &amp; Kertas Café, a cozy
+                destination for quality coffee, delicious
+                pastries and a comfortable space for studying,
+                relaxing and connecting.
+            </p>
+
+            <p class="ssm-info">
+                SSM Registration No.: FICT-IMS458-2026
+            </p>
+        </div>
+
+        <!-- LEGALS -->
+        <div class="footer-column">
+            <h3>LEGALS</h3>
+
+            <ul>
+                <li><a href="legal.html#terms">Terms &amp; Conditions</a></li>
+                <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                <li><a href="legal.html#shipping">Shipping &amp; Return Policy</a></li>
+                <li><a href="legal.html#disclaimer">Disclaimer</a></li>
+            </ul>
+        </div>
+
+        <!-- RESOURCES -->
+        <div class="footer-column">
+            <h3>RESOURCES</h3>
+
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="catering.html">Services</a></li>
+                <li><a href="menu.html">Products</a></li>
+                <li><a href="contact.html">Bookings</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT US -->
+        <div class="footer-column">
+            <h3>CONTACT US</h3>
+
+            <ul>
+                <li>Email: kopikertas@gmail.com</li>
+                <li>Phone: +60 12-3456789</li>
+                <li>Address: Kopi & Kertas Café, Jalan Bukit Cheylon, 50200, Kuala Lumpur, Malaysia</li>
+                <li>Website: https://www.kopikertas.com</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 Kopi &amp; Kertas Café. All rights reserved.</p>
+        <p>IMS458 Group Assignment.</p>
+    </div>
+</footer>
+
+  <script src="js/tabs.js"></script>
+</body>
+</html>

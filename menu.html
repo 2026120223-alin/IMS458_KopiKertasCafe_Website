@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kopi Kertas Café menu: coffee, non-coffee drinks, pastries, study bundles, prices, and dietary notes.">
+  <title>Kopi &amp; Kertas Café | Menu</title>
+  <link rel="stylesheet" href="asset/css/style.css">
+</head>
+
+<body>  
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">Kopi &amp; Kertas</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="study-space.html">Study &amp; Perks</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="beans.html">Coffee Guide</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events &amp; FAQ</a></li>
+          <li><a href="catering.html">Catering</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container section-padding">
+    <section>
+      <h1>Menu</h1>
+      <p>Browse drink and pastry options, prices, and dietary notes. Check our <a href="beans.html">Coffee Guide</a> for bean origins and brewing ratios.</p>
+
+      <div class="filter-bar" role="group" aria-label="Menu Categories">
+        <button type="button" class="btn filter-btn is-active" data-category="all" aria-pressed="true">All</button>
+        <button type="button" class="btn btn-secondary filter-btn" data-category="coffee" aria-pressed="false">Coffee</button>
+        <button type="button" class="btn btn-secondary filter-btn" data-category="non-coffee" aria-pressed="false">Non-Coffee</button>
+        <button type="button" class="btn btn-secondary filter-btn" data-category="pastries" aria-pressed="false">Pastries</button>
+        <button type="button" class="btn btn-secondary filter-btn" data-category="bundles" aria-pressed="false">Study Bundles</button>
+      </div>
+      <p id="filter-status" class="filter-status" role="status" aria-live="polite">Showing all 14 menu items.</p>
+    </section>
+
+    <section class="section-padding">
+      <h2>Drinks, Pastries &amp; Study Sets</h2>
+      <div class="card-grid menu-grid">
+        <!-- Coffee -->
+        <article class="card menu-item" data-category="coffee">
+          <div class="menu-img-box">
+            <img src="asset/images/gula-melaka-latte.png" alt="Iced Gula Melaka Latte in a clear glass">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Coffee</span>
+            <span class="dietary-note">Vegetarian · Oat option</span>
+          </div>
+          <h3>Gula Melaka Latte</h3>
+          <p>Double espresso, milk, and Malaysian palm sugar. Hot or iced.</p>
+          <p class="menu-price">RM 13.50</p>
+        </article>
+
+        <article class="card menu-item" data-category="coffee">
+          <div class="menu-img-box">
+            <img src="asset/images/pour-over.png" alt="Hand pour-over coffee brewed into a glass server">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Coffee</span>
+            <span class="dietary-note">Vegan · Dairy-Free</span>
+          </div>
+          <h3>Single-Origin Pour Over</h3>
+          <p>Clean filter brew rotating regional and highland lots. See <a href="beans.html">Coffee Guide</a>.</p>
+          <p class="menu-price">RM 15.00</p>
+        </article>
+
+        <article class="card menu-item" data-category="coffee">
+          <div class="menu-img-box">
+            <img src="asset/images/americano.png" alt="Classic black Americano in a ceramic cup">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Coffee</span>
+            <span class="dietary-note">Vegan · Zero sugar</span>
+          </div>
+          <h3>Kertas Americano</h3>
+          <p>Balanced espresso with hot or chilled filtered water for steady focus.</p>
+          <p class="menu-price">RM 9.50</p>
+        </article>
+
+        <article class="card menu-item" data-category="coffee">
+          <div class="menu-img-box">
+            <img src="asset/images/spanish-latte.png" alt="Creamy iced Spanish latte in a tall glass">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Coffee</span>
+            <span class="dietary-note">Vegetarian · Less sweet option</span>
+          </div>
+          <h3>Spanish Latte</h3>
+          <p>Velvety espresso layered with condensed milk and cold milk.</p>
+          <p class="menu-price">RM 13.00</p>
+        </article>
+
+        <article class="card menu-item" data-category="coffee">
+          <div class="menu-img-box">
+            <img src="asset/images/dirty-latte.png" alt="Layered dirty latte with espresso over chilled milk">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Coffee</span>
+            <span class="dietary-note">Vegetarian · Iced only</span>
+          </div>
+          <h3>Dirty Kertas Latte</h3>
+          <p>Rich ristretto shot floated over ice-cold cream and milk.</p>
+          <p class="menu-price">RM 14.50</p>
+        </article>
+
+        <!-- Non-Coffee -->
+        <article class="card menu-item" data-category="non-coffee">
+          <div class="menu-img-box">
+            <img src="asset/images/ceremonial-matcha-latte.png" alt="Iced ceremonial matcha latte layered with milk">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Non-Coffee</span>
+            <span class="dietary-note">Dairy or Oat milk</span>
+          </div>
+          <h3>Ceremonial Matcha Latte</h3>
+          <p>Stone-ground green tea whisked to order for calm, sustained energy.</p>
+          <p class="menu-price">RM 14.00</p>
+        </article>
+
+        <article class="card menu-item" data-category="non-coffee">
+          <div class="menu-img-box">
+            <img src="asset/images/roasted-hojicha.png" alt="Roasted hojicha latte in a minimalist mug">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Non-Coffee</span>
+            <span class="dietary-note">Low caffeine · Oat option</span>
+          </div>
+          <h3>Roasted Hojicha Milk</h3>
+          <p>Toasted Japanese green tea with warm caramel notes for late revisions.</p>
+          <p class="menu-price">RM 13.00</p>
+        </article>
+
+        <article class="card menu-item" data-category="non-coffee">
+          <div class="menu-img-box">
+            <img src="asset/images/70%-dark-chocolate-mocha.png" alt="Dark chocolate drink in a ceramic cup">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Non-Coffee</span>
+            <span class="dietary-note">Vegetarian · Oat option</span>
+          </div>
+          <h3>70% Dark Chocolate</h3>
+          <p>Bittersweet cocoa blended smoothly with steamed or iced milk.</p>
+          <p class="menu-price">RM 12.50</p>
+        </article>
+
+        <article class="card menu-item" data-category="non-coffee">
+          <div class="menu-img-box">
+            <img src="asset/images/yuzu-citrus-fizz.png" alt="Sparkling yuzu citrus drink with ice">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Non-Coffee</span>
+            <span class="dietary-note">Vegan · Caffeine-Free</span>
+          </div>
+          <h3>Yuzu Citrus Fizz</h3>
+          <p>Bright Japanese yuzu and sparkling water for a midday reset.</p>
+          <p class="menu-price">RM 11.50</p>
+        </article>
+
+        <!-- Pastries -->
+        <article class="card menu-item" data-category="pastries">
+          <div class="menu-img-box">
+            <img src="asset/images/small-batch-butter-croissant.png" alt="Flaky golden butter croissant on a small plate">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Pastries</span>
+            <span class="dietary-note">Contains dairy &amp; gluten</span>
+          </div>
+          <h3>Small-Batch Butter Croissant</h3>
+          <p>Crisp laminated layers baked fresh every morning before doors open.</p>
+          <p class="menu-price">RM 8.50</p>
+        </article>
+
+        <article class="card menu-item" data-category="pastries">
+          <div class="menu-img-box">
+            <img src="asset/images/vegan-banana-walnut-loaf.png" alt="Slice of moist vegan banana bread with walnuts">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Pastries</span>
+            <span class="dietary-note">Vegan · Contains walnuts</span>
+          </div>
+          <h3>Vegan Banana Walnut Loaf</h3>
+          <p>Plant-based, lightly spiced slice suited for long study blocks.</p>
+          <p class="menu-price">RM 9.00</p>
+        </article>
+
+        <article class="card menu-item" data-category="pastries">
+          <div class="menu-img-box">
+            <img src="asset/images/matcha-almond-danish.png" alt="Matcha almond pastry on a ceramic plate">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Pastries</span>
+            <span class="dietary-note">Contains nuts, dairy &amp; gluten</span>
+          </div>
+          <h3>Matcha Almond Danish</h3>
+          <p>Flaky pastry filled with roasted almond frangipane and matcha glaze.</p>
+          <p class="menu-price">RM 11.00</p>
+        </article>
+
+        <!-- Study Bundles -->
+        <article class="card menu-item" data-category="bundles">
+          <div class="menu-img-box">
+            <img src="asset/images/hour-study-set.png" alt="Coffee cup and pastry set on a wooden desk">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Study Bundles</span>
+            <span class="dietary-note">Vegan swap available</span>
+          </div>
+          <h3>3-Hour Study Set</h3>
+          <p>Any standard latte or Americano paired with a croissant or banana loaf.</p>
+          <p class="menu-price">RM 19.00</p>
+        </article>
+
+        <article class="card menu-item" data-category="bundles">
+          <div class="menu-img-box">
+            <img src="asset/images/hour-group-revision-box.png" alt="Coffee drinks and pastries arranged for a study group">
+          </div>
+          <div class="menu-meta">
+            <span class="badge">Study Bundles</span>
+            <span class="dietary-note">For 2–3 students</span>
+          </div>
+          <h3>Group Revision Box</h3>
+          <p>Two lattes or matcha drinks plus three assorted pastries for project sprints.</p>
+          <p class="menu-price">RM 42.00</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- COMPANY INFO -->
+        <div class="footer-column">
+            <h3>COMPANY INFO</h3>
+
+            <p><strong>Kopi &amp; Kertas Café</strong></p>
+
+            <p>
+                Welcome to Kopi &amp; Kertas Café, a cozy
+                destination for quality coffee, delicious
+                pastries and a comfortable space for studying,
+                relaxing and connecting.
+            </p>
+
+            <p class="ssm-info">
+                SSM Registration No.: FICT-IMS458-2026
+            </p>
+        </div>
+
+        <!-- LEGALS -->
+        <div class="footer-column">
+            <h3>LEGALS</h3>
+
+            <ul>
+                <li><a href="legal.html#terms">Terms &amp; Conditions</a></li>
+                <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                <li><a href="legal.html#shipping">Shipping &amp; Return Policy</a></li>
+                <li><a href="legal.html#disclaimer">Disclaimer</a></li>
+            </ul>
+        </div>
+
+        <!-- RESOURCES -->
+        <div class="footer-column">
+            <h3>RESOURCES</h3>
+
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="catering.html">Services</a></li>
+                <li><a href="menu.html">Products</a></li>
+                <li><a href="contact.html">Bookings</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT US -->
+        <div class="footer-column">
+            <h3>CONTACT US</h3>
+
+            <ul>
+                <li>Email: kopikertas@gmail.com</li>
+                <li>Phone: +60 12-3456789</li>
+                <li>Address: Kopi & Kertas Café, Jalan Bukit Cheylon, 50200, Kuala Lumpur, Malaysia</li>
+                <li>Website: https://www.kopikertas.com</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 Kopi &amp; Kertas Café. All rights reserved.</p>
+        <p>IMS458 Group Assignment.</p>
+    </div>
+</footer>
+
+  <script src="js/filter.js"></script>
+</body>
+</html>

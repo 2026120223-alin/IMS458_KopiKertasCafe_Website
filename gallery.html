@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" >
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Explore Kopi & Kertas study zones, Wi-Fi amenities, and student loyalty perks.">
+        <title>Kopi &amp; Kertas | Gallery &amp; Perks</title>
+        <link rel="stylesheet" href="asset/css/style.css">
+    </head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">Kopi &amp; Kertas</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="study-space.html" >Study &amp; Perks</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="beans.html">Coffee Guide</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="events.html">Events &amp; FAQ</a></li>
+          <li><a href="catering.html">Catering</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container section-padding">
+    <section>
+      <h1>Gallery</h1>
+      <p>Take a peek inside Kopi &amp; Kertas Café and our study-friendly spaces. Browse our gallery of photos showcasing our cozy interior, specialty drinks, and student perks.</p>
+    </section>
+
+    <section class="section-padding">
+      <h2>Photo Gallery</h2>
+      <p>Click on any image to view a larger version in the lightbox.</p>
+
+<div class="card-grid gallery-grid">
+    <figure class="card gallery-item">
+      <button type="button" class="lightbox-trigger"
+        data-full="asset/images/cafe-exterior.png"
+        data-caption="Storefront exterior and warm entrance of Kopi &amp; Kertas">
+        <img src="asset/images/cafe-exterior.png" alt="Storefront exterior and warm entrance of Kopi &amp; Kertas">
+      </button>
+      <figcaption>Storefront Exterior</figcaption>
+    </figure>
+
+    <figure class="card gallery-item">
+      <button type="button" class="lightbox-trigger"
+        data-full="asset/images/images_cafe-interior.png"
+        data-caption="Wooden tables, warm lighting, and bookshelves inside Kopi &amp; Kertas">
+        <img src="asset/images/images_cafe-interior.png" alt="Wooden tables, warm lighting, and bookshelves inside Kopi &amp; Kertas">
+      </button>
+      <figcaption>Two-Level Study Interior</figcaption>
+    </figure>
+
+    <figure class="card gallery-item">
+      <button type="button" class="lightbox-trigger"
+        data-full="asset/images/images_counter-signboard.png"
+        data-caption="Espresso bar counter with overhead menu board">
+        <img src="asset/images/images_counter-signboard.png" alt="Espresso bar counter with overhead menu board">
+      </button>
+      <figcaption>Counter &amp; Menu Board</figcaption>
+    </figure>
+
+    <figure class="card gallery-item">
+      <button type="button" class="lightbox-trigger"
+        data-full="asset/images/images_study-booths.png"
+        data-caption="Quiet study booths with warm lighting and power access">
+        <img src="asset/images/images_study-booths.png" alt="Quiet study booths with warm lighting and power access">
+      </button>
+      <figcaption>Study Corners &amp; Seating</figcaption>
+    </figure>
+
+    <figure class="card gallery-item">
+      <button type="button" class="lightbox-trigger"
+        data-full="asset/images/images_gula-melaka-latte.png"
+        data-caption="Signature Gula Melaka Latte poured to order">
+        <img src="asset/images/images_gula-melaka-latte.png" alt="Iced Gula Melaka Latte in a clear glass">
+      </button>
+      <figcaption>Signature Espresso &amp; Pours</figcaption>
+    </figure>
+
+    <figure class="card gallery-item">
+      <button type="button" class="lightbox-trigger"
+        data-full="asset/images/images_croissant.png"
+        data-caption="Small-batch butter croissants baked fresh every morning">
+        <img src="asset/images/images_croissant.png" alt="Flaky golden butter croissant on a small plate">
+      </button>
+      <figcaption>Morning Pastry Counter</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Lightbox Modal (hooked to js/gallery.js) -->
+<div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+  <div class="lightbox-backdrop" data-lightbox-close></div>
+  <div class="lightbox-dialog">
+    <button type="button" class="lightbox-close" aria-label="Close image preview" data-lightbox-close>&times;</button>
+    <img id="lightbox-image" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+</div>
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- COMPANY INFO -->
+        <div class="footer-column">
+            <h3>COMPANY INFO</h3>
+
+            <p><strong>Kopi &amp; Kertas Café</strong></p>
+
+            <p>
+                Welcome to Kopi &amp; Kertas Café, a cozy
+                destination for quality coffee, delicious
+                pastries and a comfortable space for studying,
+                relaxing and connecting.
+            </p>
+
+            <p class="ssm-info">
+                SSM Registration No.: FICT-IMS458-2026
+            </p>
+        </div>
+
+        <!-- LEGALS -->
+        <div class="footer-column">
+            <h3>LEGALS</h3>
+
+            <ul>
+                <li><a href="legal.html#terms">Terms &amp; Conditions</a></li>
+                <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                <li><a href="legal.html#shipping">Shipping &amp; Return Policy</a></li>
+                <li><a href="legal.html#disclaimer">Disclaimer</a></li>
+            </ul>
+        </div>
+
+        <!-- RESOURCES -->
+        <div class="footer-column">
+            <h3>RESOURCES</h3>
+
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="catering.html">Services</a></li>
+                <li><a href="menu.html">Products</a></li>
+                <li><a href="contact.html">Bookings</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT US -->
+        <div class="footer-column">
+            <h3>CONTACT US</h3>
+
+            <ul>
+                <li>Email: kopikertas@gmail.com</li>
+                <li>Phone: +60 12-3456789</li>
+                <li>Address: Kopi & Kertas Café, Jalan Bukit Cheylon, 50200, Kuala Lumpur, Malaysia</li>
+                <li>Website: https://www.kopikertas.com</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 Kopi &amp; Kertas Café. All rights reserved.</p>
+        <p>IMS458 Group Assignment.</p>
+    </div>
+</footer>
+
+
+  <script src="js/gallery.js"></script>  
+</body>
+</html>
